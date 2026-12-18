@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "Le Quoc Trung",
-    "label": "Solution Engineer",
+    "label": "Forward Deployed Engineer",
     "email": "leqtrungit@gmail.com",
     "phone": "+84 908 103 573",
     "url": "https://lequoctrung.vn",
-    "summary": "Tôi làm việc ở giao điểm giữa kỹ thuật và chiến lược — tìm ra điểm nghẽn, thiết kế bước đi tiếp theo và đồng hành giúp các đội nhóm trở nên chủ động giải quyết vấn đề.",
+    "summary": "Đồng sáng lập DAT Software. Tôi làm việc ở nơi phần mềm gặp khách hàng, đưa hệ thống AI-native từ yêu cầu đầu tiên đến production.",
     "location": {
       "city": "TP. Hồ Chí Minh",
       "countryCode": "VN"
@@ -52,6 +52,7 @@
       "name": "Bosch Global Software Technologies Vietnam",
       "position": "Điều phối viên dự án kỹ thuật",
       "startDate": "2025-12",
+      "endDate": "2026-11",
       "summary": "Tại văn phòng",
       "_note": "Website hero copy reuses highlights[0] as a narrative summary, and shows highlights[1:] as bullets — write highlights[0] as a 1-line role narrative.",
       "highlights": [
@@ -74,6 +75,7 @@
       "name": "Bosch Global Software Technologies Vietnam",
       "position": "Kỹ sư phần mềm",
       "startDate": "2022-12",
+      "endDate": "2026-11",
       "summary": "Tại văn phòng",
       "_note": "Website hero copy reuses highlights[0] as a narrative summary, and shows highlights[1:] as bullets — write highlights[0] as a 1-line role narrative.",
       "highlights": [
@@ -138,37 +140,50 @@
   "publications": [],
   "skills": [
     {
-      "name": "Kỹ năng mềm",
+      "name": "Triển khai cùng khách hàng",
       "keywords": [
-        "Phát triển phần mềm",
-        "Phương pháp Agile",
-        "Quản lý dự án",
-        "Triển khai dự án trọn vòng đời",
-        "Phối hợp liên chức năng",
-        "Lãnh đạo và quản lý",
-        "Tinh thần khởi nghiệp"
+        "Khám phá vấn đề cùng khách hàng",
+        "Từ yêu cầu đến production",
+        "Thiết kế giải pháp cùng các bên liên quan",
+        "Triển khai tại chỗ",
+        "Tư vấn kỹ thuật"
       ]
     },
     {
-      "name": "Kỹ năng chuyên môn",
+      "name": "Phát triển AI-native",
       "keywords": [
-        "Angular",
-        "React.js",
-        "Spring Boot",
-        "Oracle Database",
-        "Docker",
-        "OpenShift",
-        "GitHub Actions",
-        "Power BI",
-        "Unix Shell",
-        "System Architecture"
+        "AI agent",
+        "RAG",
+        "Tích hợp LLM",
+        "Quy trình agentic",
+        "Tự động hóa quy trình"
+      ]
+    },
+    {
+      "name": "Kỹ thuật",
+      "keywords": [
+        "Kiến trúc hệ thống",
+        "Web full-stack",
+        "API & mô hình dữ liệu",
+        "Container & CI/CD",
+        "Hạ tầng tự vận hành"
+      ]
+    },
+    {
+      "name": "Lãnh đạo",
+      "keywords": [
+        "Xây dựng đội kỹ thuật",
+        "Kèm cặp",
+        "Quản lý dự án",
+        "Bàn giao theo Agile",
+        "Khởi nghiệp"
       ]
     }
   ],
   "projects": [
     {
-      "name": "Media AI Automation Pipeline",
-      "description": "Dẫn dắt nhóm 3 người sản xuất 1.500 video mỗi ngày, không cần chỉnh sửa thủ công",
+      "name": "Pipeline tự động hóa video bằng AI",
+      "description": "Dẫn dắt nhóm 3 người xây dựng pipeline xuất 1.500 video mỗi ngày cho một khách hàng truyền thông, không cần chỉnh sửa thủ công",
       "highlights": [],
       "tags": [
         "n8n",
@@ -179,8 +194,8 @@
       ]
     },
     {
-      "name": "HGM Orders – BPM Platform",
-      "description": "Bàn giao 3 nền tảng tùy biến; rút ngắn 60% chu trình xử lý đơn hàng",
+      "name": "Nền tảng quy trình đặt hàng",
+      "description": "Bàn giao 3 nền tảng quản lý đơn hàng tùy biến cho khách hàng; rút ngắn 60% chu trình xử lý đơn hàng",
       "highlights": [],
       "tags": [
         "React",
@@ -191,8 +206,8 @@
       ]
     },
     {
-      "name": "D365 AI Agent PoC",
-      "description": "Một mình xây dựng AI agent ứng dụng RAG, trả lời tức thì các câu hỏi về tài liệu",
+      "name": "AI agent tra cứu tài liệu (PoC)",
+      "description": "Một mình xây dựng AI agent ứng dụng RAG, trả lời tức thì các câu hỏi về tài liệu phần mềm doanh nghiệp",
       "highlights": [],
       "tags": [
         "AutoGen",

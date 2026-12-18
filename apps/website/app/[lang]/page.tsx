@@ -4,7 +4,7 @@ import { HeroSection } from "@/components/sections/HeroSection";
 import { TransformationsSection } from "@/components/sections/TransformationsSection";
 import { WorkSection } from "@/components/sections/WorkSection";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
-import { StackSection } from "@/components/sections/StackSection";
+import { CapabilitiesSection } from "@/components/sections/CapabilitiesSection";
 import { LatestBlogSection } from "@/components/sections/LatestBlogSection";
 import { EducationCertificatesSection } from "@/components/sections/EducationCertificatesSection";
 import { ContactSection } from "@/components/sections/ContactSection";
@@ -38,7 +38,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
         <WorkSection work={profile.work} locale={lang} dict={dict.sections} />
         <TransformationsSection dict={dict.transformations} />
         <ProjectsSection projects={profile.projects} dict={dict.sections} />
-        <StackSection skills={profile.skills} dict={dict.sections} />
+        <CapabilitiesSection skills={profile.skills} dict={dict.sections} />
         <EducationCertificatesSection education={profile.education} certificates={profile.certificates} locale={lang} dict={dict.sections} />
         <LatestBlogSection locale={lang} dict={dict.sections} />
       </main>

@@ -134,6 +134,7 @@ a:hover .cover-inner img { transform: scale(1.03); }
 .tf-box .sec-head { margin-bottom: 24px; }
 .fish { position: relative; width: 1166px; height: 620px; }
 .fish-spine { position: absolute; left: 0; top: 309px; width: 930px; height: 3px; background: var(--gold); }
+.fish-spine::after { content: ""; position: absolute; right: -14px; top: -7px; border-left: 16px solid var(--gold); border-top: 8.5px solid transparent; border-bottom: 8.5px solid transparent; }
 .fish-bone { position: absolute; width: 2.5px; height: 150px; background: var(--gold); }
 .fish-bone.up { top: 160px; transform: rotate(-30deg); transform-origin: bottom; }
 .fish-bone.down { top: 310px; transform: rotate(30deg); transform-origin: top; }
@@ -147,9 +148,6 @@ a:hover .cover-inner img { transform: scale(1.03); }
 .tf-to { font: 750 20px/1.2 var(--font); background: var(--gold); color: var(--ink); padding: 6px 12px; }
 .fish-tag { position: absolute; width: 180px; display: flex; justify-content: center; }
 .tf-tag { font: 800 17px/1 var(--font); letter-spacing: 0.1em; color: var(--gold-light); background: var(--ink); border: 1.5px solid var(--gold); padding: 7px 12px; white-space: nowrap; }
-.fish-effect { position: absolute; left: 930px; top: 235px; width: 236px; height: 150px; background: var(--red); color: var(--paper); padding: 20px; display: flex; flex-direction: column; justify-content: space-between; clip-path: polygon(0 0, 82% 0, 100% 50%, 82% 100%, 0 100%); }
-.effect-label { font: 800 18px var(--font); font-stretch: 75%; letter-spacing: 0.16em; }
-.effect-text { font: 800 23px/1.05 var(--font); max-width: 150px; }
 .tf-list { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* ---------- home: projects / stack / education ---------- */
@@ -164,6 +162,7 @@ a:hover .cover-inner img { transform: scale(1.03); }
 
 .stack { padding-top: 56px; padding-bottom: 24px; }
 .stack .sec-head { margin-bottom: 24px; }
+.stack-intro { font: 400 17px/1.5 var(--font); color: var(--text-muted); margin: 0 0 20px; max-width: 640px; }
 .stack-row { display: grid; grid-template-columns: 234px 1fr; gap: 24px; padding: 18px 0; border-top: 1.5px solid var(--rule); }
 .stack-name { font: 750 17px var(--font); }
 .stack-kw { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -354,8 +353,6 @@ a:hover .cover-inner img { transform: scale(1.03); }
   .tf-item { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 20px; border: 1px dashed var(--gold-dark); }
   .tf-item .tf-tag { font-size: 13px; padding: 5px 9px; margin-bottom: 4px; }
   .tf-item .tf-arrow { padding-left: 16px; }
-  .tf-effect { grid-column: 1 / -1; background: var(--red); color: var(--paper); padding: 18px 20px; display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
-  .tf-effect .effect-text { max-width: none; }
 }
 
 @media (max-width: 1024px) {

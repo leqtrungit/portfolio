@@ -17,7 +17,7 @@ export function HomeHeader({ name, locale, dict }: HomeHeaderProps) {
       links={[
         { href: "#work", label: dict.work, secondary: true },
         { href: "#projects", label: dict.projects, secondary: true },
-        { href: "#stack", label: dict.stack, secondary: true },
+        { href: "#capabilities", label: dict.capabilities, secondary: true },
         { href: localePath(locale, "/blog"), label: dict.blog },
         { href: "#contact", label: dict.contact },
       ]}

@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "Le Quoc Trung",
-    "label": "Solution Engineer",
+    "label": "Forward Deployed Engineer",
     "email": "leqtrungit@gmail.com",
     "phone": "+84 908 103 573",
     "url": "https://lequoctrung.vn",
-    "summary": "I work at the intersection of engineering and strategy — diagnosing what's broken, designing what's next, and coaching teams to become independent problem-solvers.",
+    "summary": "Co-founder of DAT Software. I work where software meets the customer and ship AI-native systems from first requirement to production.",
     "location": {
       "city": "Ho Chi Minh City",
       "countryCode": "VN"
@@ -52,6 +52,7 @@
       "name": "Bosch Global Software Technologies Vietnam",
       "position": "Technical Project Coordinator",
       "startDate": "2025-12",
+      "endDate": "2026-11",
       "summary": "On Site",
       "_note": "Website hero copy reuses highlights[0] as a narrative summary, and shows highlights[1:] as bullets — write highlights[0] as a 1-line role narrative.",
       "highlights": [
@@ -74,6 +75,7 @@
       "name": "Bosch Global Software Technologies Vietnam",
       "position": "Software Engineer",
       "startDate": "2022-12",
+      "endDate": "2026-11",
       "summary": "On Site",
       "_note": "Website hero copy reuses highlights[0] as a narrative summary, and shows highlights[1:] as bullets — write highlights[0] as a 1-line role narrative.",
       "highlights": [
@@ -138,37 +140,50 @@
   "publications": [],
   "skills": [
     {
-      "name": "Soft Skills",
+      "name": "Forward deployment",
       "keywords": [
-        "Software Development",
-        "Agile Methodologies",
-        "Project Management",
-        "End-to-End Project Delivery",
-        "Cross-Functional Collaboration",
-        "Leadership and Management",
-        "Entrepreneurship"
+        "Customer discovery",
+        "Requirements to production",
+        "Solution design with stakeholders",
+        "On-site delivery",
+        "Technical consulting"
       ]
     },
     {
-      "name": "Technical Skills",
+      "name": "AI-native development",
       "keywords": [
-        "Angular",
-        "React.js",
-        "Spring Boot",
-        "Oracle Database",
-        "Docker",
-        "OpenShift",
-        "GitHub Actions",
-        "Power BI",
-        "Unix Shell",
-        "System Architecture"
+        "AI agents",
+        "RAG",
+        "LLM integration",
+        "Agentic workflows",
+        "Workflow automation"
+      ]
+    },
+    {
+      "name": "Engineering",
+      "keywords": [
+        "System architecture",
+        "Full-stack web",
+        "APIs & data modeling",
+        "Containers & CI/CD",
+        "Self-hosted infrastructure"
+      ]
+    },
+    {
+      "name": "Leadership",
+      "keywords": [
+        "Engineering team building",
+        "Mentoring",
+        "Project management",
+        "Agile delivery",
+        "Entrepreneurship"
       ]
     }
   ],
   "projects": [
     {
-      "name": "Media AI Automation Pipeline",
-      "description": "Led 3-person team producing 1,500 videos daily with zero manual edits",
+      "name": "AI Video Automation Pipeline",
+      "description": "Led a 3-person team building a pipeline that ships 1,500 videos a day for a media client, with zero manual edits",
       "highlights": [],
       "tags": [
         "n8n",
@@ -179,8 +194,8 @@
       ]
     },
     {
-      "name": "HGM Orders – BPM Platform",
-      "description": "Delivered 3 customized platforms; reduced order cycle by 60%",
+      "name": "Order Workflow Platform",
+      "description": "Delivered 3 customized order-management platforms for a client; cut the order cycle by 60%",
       "highlights": [],
       "tags": [
         "React",
@@ -191,8 +206,8 @@
       ]
     },
     {
-      "name": "D365 AI Agent PoC",
-      "description": "Solo-built RAG-powered AI agent enabling instant documentation answers",
+      "name": "AI Documentation Agent (PoC)",
+      "description": "Solo-built a RAG-powered AI agent that answers enterprise software documentation questions instantly",
       "highlights": [],
       "tags": [
         "AutoGen",

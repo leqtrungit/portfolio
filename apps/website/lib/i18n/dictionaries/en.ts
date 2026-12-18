@@ -8,7 +8,7 @@ export const en = {
   nav: {
     work: "work",
     projects: "projects",
-    stack: "stack",
+    capabilities: "capabilities",
     blog: "blog",
     contact: "contact",
     portfolio: "portfolio",
@@ -32,19 +32,18 @@ export const en = {
   },
   transformations: {
     label: "Selected transformations",
-    effectLabel: "EFFECT",
-    effectText: "Root cause, fixed",
     items: [
       { from: "manual 1st-level support", to: "AI agent, 60% less dev effort", tag: "BOSCH" },
-      { from: "manual video edits", to: "1,500 auto-shipped / day", tag: "MEDIA AI" },
-      { from: "60-step order cycle", to: "60% faster, 0 errors", tag: "HGM BPM" },
+      { from: "manual video edits", to: "1,500 auto-shipped / day", tag: "AI VIDEO" },
+      { from: "60-step order cycle", to: "60% faster, 0 errors", tag: "ORDER BPM" },
       { from: "siloed engineers", to: "100% proactive owners", tag: "DAT · BOSCH" },
     ],
   },
   sections: {
     experience: "Experience",
     projects: "Selected projects",
-    stack: "Stack",
+    capabilities: "Capabilities",
+    capabilitiesIntro: "No fixed stack. I start from the problem and pick whatever fits it best.",
     education: "Education",
     certificates: "Certificates",
     latestBlog: "Latest from the blog",

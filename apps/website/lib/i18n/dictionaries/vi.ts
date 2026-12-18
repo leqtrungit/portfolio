@@ -4,7 +4,7 @@ export const vi: Dictionary = {
   nav: {
     work: "kinh nghiệm",
     projects: "dự án",
-    stack: "công nghệ",
+    capabilities: "năng lực",
     blog: "blog",
     contact: "liên hệ",
     portfolio: "portfolio",
@@ -27,19 +27,18 @@ export const vi: Dictionary = {
   },
   transformations: {
     label: "Những chuyển đổi tiêu biểu",
-    effectLabel: "KẾT QUẢ",
-    effectText: "Xử lý tận gốc",
     items: [
       { from: "hỗ trợ cấp 1 thủ công", to: "AI agent, giảm 60% công sức dev", tag: "BOSCH" },
-      { from: "chỉnh sửa video thủ công", to: "1.500 video tự động xuất / ngày", tag: "MEDIA AI" },
-      { from: "quy trình đặt hàng 60 bước", to: "nhanh hơn 60%, 0 lỗi", tag: "HGM BPM" },
+      { from: "chỉnh sửa video thủ công", to: "1.500 video tự động xuất / ngày", tag: "AI VIDEO" },
+      { from: "quy trình đặt hàng 60 bước", to: "nhanh hơn 60%, 0 lỗi", tag: "ORDER BPM" },
       { from: "kỹ sư làm việc rời rạc", to: "100% chủ động, tự làm chủ", tag: "DAT · BOSCH" },
     ],
   },
   sections: {
     experience: "Kinh nghiệm",
     projects: "Dự án tiêu biểu",
-    stack: "Công nghệ",
+    capabilities: "Năng lực",
+    capabilitiesIntro: "Tôi không bắt đầu từ một bộ công nghệ cố định. Tôi bắt đầu từ vấn đề và chọn thứ phù hợp nhất.",
     education: "Học vấn",
     certificates: "Chứng chỉ",
     latestBlog: "Bài viết mới nhất",

@@ -54,10 +54,6 @@ export function TransformationsSection({ dict }: TransformationsSectionProps) {
                 </div>
               );
             })}
-            <div className="fish-effect">
-              <span className="effect-label">{dict.effectLabel}</span>
-              <span className="effect-text">{dict.effectText}</span>
-            </div>
           </div>
 
           {/* Narrow screens (and screen readers): the same content as a list. */}
@@ -68,10 +64,6 @@ export function TransformationsSection({ dict }: TransformationsSectionProps) {
                 <Cause item={item} />
               </li>
             ))}
-            <li className="tf-effect">
-              <span className="effect-label">{dict.effectLabel}</span>
-              <span className="effect-text">{dict.effectText}</span>
-            </li>
           </ul>
         </div>
       </div>

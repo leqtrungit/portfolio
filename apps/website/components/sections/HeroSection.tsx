@@ -13,7 +13,7 @@ export interface HeroSectionProps {
 
 export function HeroSection({ basics, dict, lineBreaks = true }: HeroSectionProps) {
   const linkedIn = basics.profiles.find((p) => p.network === "LinkedIn");
-  // "Solution Engineer" → highlight the first word only.
+  // "Forward Deployed Engineer" → highlight the first word only.
   const [roleFirst, ...roleRest] = (basics.label ?? "").split(" ");
 
   return (
